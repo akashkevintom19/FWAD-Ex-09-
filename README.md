@@ -37,6 +37,9 @@ CODE:
 
 OUTPUT:
 
+
+<img width="1920" height="1080" alt="Screenshot (83)" src="https://github.com/user-attachments/assets/246ef969-6997-441f-808c-a0063017668f" />
+
 RESULT:
 
 The program to design, develop, and deploy a web application for event registration using the Figma UI tool is completed successfully.
