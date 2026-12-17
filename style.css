@@ -1,0 +1,161 @@
+.main-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 36px 20px 48px;
+  position: relative;
+  background-color: var(--luminaforge-tokens-color-bg);
+}
+
+.main-area .card {
+  display: flex;
+  flex-direction: column;
+  width: 760px;
+  max-width: 100%;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 32px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: var(--luminaforge-tokens-color-surface);
+  border-radius: var(--luminaforge-tokens-radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--luminaforge-tokens-color-border);
+  box-shadow: var(--shadow-card);
+}
+
+.main-area .badge {
+  display: inline-flex;
+  align-items: flex-start;
+  padding: 5px 12px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: var(--luminaforge-tokens-color-primary-soft);
+  border-radius: var(--luminaforge-tokens-radius-full);
+  overflow: hidden;
+}
+
+.main-area .annual-design-dev {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--caption-XS-font-family);
+  font-weight: var(--caption-XS-font-weight);
+  color: var(--luminaforge-tokens-color-primary);
+  font-size: var(--caption-XS-font-size);
+  letter-spacing: var(--caption-XS-letter-spacing);
+  line-height: var(--caption-XS-line-height);
+  white-space: nowrap;
+  font-style: var(--caption-XS-font-style);
+}
+
+.main-area .event-title {
+  font-family: "Inter", Helvetica, sans-serif;
+  font-weight: 700;
+  color: var(--luminaforge-tokens-color-text);
+  font-size: 30px;
+  letter-spacing: -0.45px;
+  line-height: 39px;
+  position: relative;
+  align-self: stretch;
+}
+
+.main-area .event-description {
+  font-family: var(--body-SM-font-family);
+  font-weight: var(--body-SM-font-weight);
+  color: var(--luminaforge-tokens-color-text-muted);
+  font-size: var(--body-SM-font-size);
+  letter-spacing: var(--body-SM-letter-spacing);
+  line-height: var(--body-SM-line-height);
+  position: relative;
+  align-self: stretch;
+  font-style: var(--body-SM-font-style);
+}
+
+.main-area .meta-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.main-area .div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 14px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  background-color: #fafbfd;
+  border-radius: var(--luminaforge-tokens-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--luminaforge-tokens-color-border);
+}
+
+.main-area .text-wrapper {
+  position: relative;
+  width: fit-content;
+  font-family: var(--caption-XS-font-family);
+  font-weight: var(--caption-XS-font-weight);
+  color: var(--luminaforge-tokens-color-text-muted);
+  font-size: var(--caption-XS-font-size);
+  letter-spacing: var(--caption-XS-letter-spacing);
+  line-height: var(--caption-XS-line-height);
+  white-space: nowrap;
+  font-style: var(--caption-XS-font-style);
+}
+
+.main-area .text-wrapper-2 {
+  position: relative;
+  width: fit-content;
+  font-family: var(--label-MD-font-family);
+  font-weight: var(--label-MD-font-weight);
+  color: var(--luminaforge-tokens-color-text);
+  font-size: var(--label-MD-font-size);
+  letter-spacing: var(--label-MD-letter-spacing);
+  line-height: var(--label-MD-line-height);
+  white-space: nowrap;
+  font-style: var(--label-MD-font-style);
+}
+
+.main-area .actions-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.main-area .button-register-now {
+  display: flex;
+  width: 180px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  position: relative;
+  background-color: var(--luminaforge-tokens-color-primary);
+  border-radius: var(--luminaforge-tokens-radius-sm);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.main-area .text-wrapper-3 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: var(--button-MD-font-family);
+  font-weight: var(--button-MD-font-weight);
+  color: var(--luminaforge-tokens-color-white);
+  font-size: var(--button-MD-font-size);
+  letter-spacing: var(--button-MD-letter-spacing);
+  line-height: var(--button-MD-line-height);
+  white-space: nowrap;
+  font-style: var(--button-MD-font-style);
+}
